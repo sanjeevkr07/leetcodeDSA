@@ -7,8 +7,8 @@ class Solution {
             Integer j = mp.get(req);
             if(j != null)
                 return new int[]{i,j};
-            else
-                mp.put(nums[i],i);
+        
+            mp.put(nums[i],i);
 
         }
 
