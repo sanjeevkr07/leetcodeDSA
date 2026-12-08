@@ -4,8 +4,9 @@ class Solution {
 
         for(int i = 0 ; i < nums.length ; i++){
             int req = target - nums[i];
-            if(mp.containsKey(req))
-                return new int[]{i,mp.get(req)};
+            Integer j = mp.get(req);
+            if(j != null)
+                return new int[]{i,j};
             else
                 mp.put(nums[i],i);
 
