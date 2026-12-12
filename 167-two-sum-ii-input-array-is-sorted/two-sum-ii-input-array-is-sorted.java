@@ -9,7 +9,7 @@ class Solution {
             if(sum < target) l++;
             else r--;
         }
-        return null;
+        return new int[0];
         
     }
 }
