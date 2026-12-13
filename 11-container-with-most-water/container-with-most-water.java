@@ -6,7 +6,6 @@ class Solution {
             int leftHeight = height[l];
             int rightHeight = height[r];
             int prod = Math.min(leftHeight,rightHeight) * (r-l);
-            System.out.println(prod);
             volume = Math.max(volume,prod);
             if(leftHeight < rightHeight) l++;
             else r--;
