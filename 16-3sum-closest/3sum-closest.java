@@ -9,6 +9,7 @@ class Solution {
                     int sum = nums[i] + nums[l] + nums[r];
                     // System.out.println(i+ " "+ l + " "+ r);
                     int checkDiff = Math.abs(target - sum );
+                    if(sum == target)  return sum ;
                     if( checkDiff < closest){
                         closest = checkDiff;
                         closestSum = sum;
