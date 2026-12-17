@@ -12,9 +12,16 @@ class Solution {
                     if( checkDiff < closest){
                         closest = checkDiff;
                         closestSum = sum;
+                        
                     }
-                    if(sum < target) l++;
-                    else r--;
+                    if(sum < target) {
+                        l++;
+                        while( l < r && nums[l] == nums[l-1]) l++;
+                    }
+                    else {
+                        r--;
+                        while( l < r && nums[r] == nums[r+1]) r--; 
+                    }
             }
         }
         return closestSum;
