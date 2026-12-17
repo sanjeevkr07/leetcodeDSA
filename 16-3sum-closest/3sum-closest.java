@@ -7,7 +7,6 @@ class Solution {
             int l = i+1; int r = nums.length -1;
             while(l < r){
                     int sum = nums[i] + nums[l] + nums[r];
-                    // System.out.println(i+ " "+ l + " "+ r);
                     int checkDiff = Math.abs(target - sum );
                     if(sum == target)  return sum ;
                     if( checkDiff < closest){
@@ -17,11 +16,9 @@ class Solution {
                     }
                     if(sum < target) {
                         l++;
-                        // while( l < r && nums[l] == nums[l-1]) l++;
                     }
                     else {
                         r--;
-                        // while( l < r && nums[r] == nums[r+1]) r--; 
                     }
             }
         }
